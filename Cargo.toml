@@ -1,0 +1,9 @@
+[package]
+name = "tiplink-jupiter-bot"
+version = "0.1.0"
+edition = "2024"
+
+[workspace]
+version = "3.0"
+members = ["backend", "indexer", "mpc", "store"]
+
